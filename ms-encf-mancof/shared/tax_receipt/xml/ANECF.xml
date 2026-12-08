@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANECF
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Encabezado>
+		<Version>1.0</Version>
+		<RncEmisor>401000131</RncEmisor>
+		<CantidadeNCFAnulados>4</CantidadeNCFAnulados>
+		<FechaHoraAnulacioneNCF>21-09-2023 23:26:22</FechaHoraAnulacioneNCF>
+	</Encabezado>
+	<DetalleAnulacion>
+		<Anulacion>
+			<NoLinea>1</NoLinea>
+			<TipoeCF>31</TipoeCF>
+			<TablaRangoSecuenciasAnuladaseNCF>
+				<Secuencias>
+					<SecuenciaeNCFDesde>E310000000002</SecuenciaeNCFDesde>
+					<SecuenciaeNCFHasta>E310000000010</SecuenciaeNCFHasta>
+				</Secuencias>
+			</TablaRangoSecuenciasAnuladaseNCF>
+			<CantidadeNCFAnulados>1</CantidadeNCFAnulados>
+		</Anulacion>
+	</DetalleAnulacion>
+	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+            <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+            <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+            <Reference URI="">
+                <Transforms>
+                    <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+                </Transforms>
+                <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+                <DigestValue>dh9wg+C5Xu3VSdjyuSaC1CMSYwXOqjlIRiqDzX09evw=</DigestValue>
+            </Reference>
+        </SignedInfo>
+        <SignatureValue>
+            ou8o7r3QBuJWLK7GkbAdeSJi36rwnEKvEMjU7SbNRNTGAGVGux/Ev2/cgdNfu7dLPdhcDhfJdI6Uj5lwmp8cyPCTAZ3nntK+MenffwJTEwbtEgLpaysDO0XA7vaODoFBikDwT1XeCNxB3TNM/RyhN+rpTtjYnlIBs82N9cdWNmKkOSxCtbKA4ZIXmBWksMhm2sEsPMjUsOq2kfkvR9iArwXek0WquzD9lUMhuoAS6OR3mo7+N1fjS/iYyjB66Rbp+2rE3NIpskLgXrxCVeIQi1vFT67VOTY8U3eeWHiCO2xieabmhH4tsgQyzszxCPhHGZyc7cNueHHJKU+A+pi3uQ==</SignatureValue>
+        <KeyInfo>
+            <X509Data>
+                <X509Certificate>
+                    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</X509Certificate>
+            </X509Data>
+        </KeyInfo>
+    </Signature>
+</ANECF>

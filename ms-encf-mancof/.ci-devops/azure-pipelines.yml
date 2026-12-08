@@ -1,0 +1,50 @@
+resources:
+  repositories:
+    - repository: templates
+      type: git
+      name: "Automatizaciones TI/pipelines-devops"
+      ref: refs/heads/gitflow
+
+    - repository: preproduccion
+      type: git
+      name: "DevOps Project/IaC-ambientes-pre-produccion"
+      ref: refs/heads/main
+
+    - repository: produccion
+      type: git
+      name: "DevOps Project/IaC-ambiente-produccion"
+      ref: refs/heads/main
+
+trigger:
+  branches:
+    include:
+      - main
+      - develop
+      - qa
+      - "hotfix/*"
+      - "bugfix/*"
+
+pr:
+  branches:
+    include:
+      - main
+      - develop
+      - qa
+
+variables:
+  - group: globals-env-release
+  - template: vars/npm-vars.yml@templates
+  - name: repo-name
+    value: "ms-encf-mancof"
+  - name: project-name
+    value: "comprobantes-electronicos"
+
+stages:
+  - template: stages/ci-cd-pipeline.yml@templates
+    parameters:
+      repositoryName: $(repo-name)
+      projectName: $(project-name)
+      sonarQubeServiceName: $(sonarQubeServiceName)
+      sonarProjectKey: $(repo-name)
+      projectType: "npm"
+      nodeVersion: "20.x"

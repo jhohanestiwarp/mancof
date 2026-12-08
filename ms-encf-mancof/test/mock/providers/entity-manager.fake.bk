@@ -1,0 +1,95 @@
+import { DataSource, EntityManager, Repository } from "typeorm";
+import { EcfRepositoryFake } from "./repositories/ecf-repository.fake";
+import { Ecf } from "../../../libs/business/src";
+
+
+/* export function entityManagerFactoryFake(em: EntityManager, reposCache: Record<string, Repository<any>> = {}) {
+  return function factory() {
+
+    function getRepositoryExtend(type) {
+      const repoName = type.name;
+
+      function customExtend(typeToExtend): any {
+
+        let custom = typeToExtend;
+
+        if (typeToExtend.target.name == "Sequential") {
+          Object.assign(custom, SequentialRepositoryFake);
+        }
+
+        if (typeToExtend.target.name == "Ecf") {
+          Object.assign(custom, EcfRepositoryFake);
+        }
+
+        const repoCached = reposCache[custom.target.name] as Repository<any>;
+
+        const { target, manager, queryRunner } = repoCached;
+        const cls = new Repository(target, manager, queryRunner);
+
+        Object.assign(cls, custom);
+        return cls;
+      }
+
+      const _repo = this["__getRepository"].bind(em);
+      const repo = _repo(type);
+
+      repo.manager = em;
+      repo["__extend"] = repo.extend;
+      repo.extend = customExtend.bind(repo);
+      reposCache[repoName] || (reposCache[repoName] = repo);
+
+      return repo;
+    }
+
+    em["__getRepository"] = em.getRepository;
+    em.getRepository = getRepositoryExtend.bind(em);
+
+    function transaction<T>(runInTransaction: (entityManager: EntityManager) => Promise<T>): Promise<T> {
+      return runInTransaction(em);
+    }
+
+    Object.assign(em, { transaction });
+
+    return em;
+  }
+
+} */
+
+export function EntityManagerFactoryFake(connection: DataSource, manager?: EntityManager & { getRepo?: () => any }) {
+  const customReposToFake: Record<string, { target: { name: string } }>[] = [
+    { [Ecf.name]: EcfRepositoryFake },
+    // { [Sequential.name]: SequentialRepositoryFake },
+  ]
+
+  return function factory() {
+
+    if (manager.getRepo == undefined) {
+      Object.assign(manager, {
+        getRepo: connection.getRepository,
+        getRepository(target) {
+
+          const repo: Repository<any> & { _extend?: () => any }
+            = this.getRepo?.call(target);
+
+          const fakeExtend = customReposToFake[target.name];
+
+          if (fakeExtend == undefined)
+            return repo;
+
+
+          repo._extend == undefined &&
+            Object.assign(repo,
+              {
+                _extend: repo.extend,
+                extend(customRepoTarget) {
+                  return this._extend.call(this, fakeExtend);
+                }
+              });
+        }
+      })
+    }
+
+    return manager;
+  }()
+}
+

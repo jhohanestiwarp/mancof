@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/nx/schemas/workspace-schema.json",
+  "version": 2,
+  "projects": {
+    "business": "libs/business",
+    "gateway": "libs/gateway",
+    "http-app": "apps/http-app"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/http-app/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nx/webpack:webpack",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/http-app",
+        "main": "apps/http-app/src/main.ts",
+        "tsConfig": "apps/http-app/tsconfig.app.json",
+        "webpackConfig": "apps/http-app/webpack.config.js",
+        "assets": ["apps/http-app/src/assets"]
+      },
+      "configurations": {
+        "production": {
+          "optimization": true,
+          "extractLicenses": true,
+          "inspect": false,
+          "fileReplacements": [
+            {
+              "replace": "./src/environments/environment.ts",
+              "with": "./src/environments/environment.prod.ts"
+            }
+          ]
+        }
+      }
+    },
+    "serve": {
+      "executor": "@nx/js:node",
+      "options": {
+        "inspect": true,
+        "buildTarget": "http-app:build"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "http-app:build:production"
+        },
+        "repl": {
+          "buildTarget": "http-app:repl"
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["apps/http-app/**/*.ts"]
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["coverage/apps/http-app"],
+      "options": {
+        "jestConfig": "apps/http-app/jest.config.ts",
+        "passWithNoTests": true
+      }
+    },
+    "repl": {
+      "executor": "@nx/webpack:webpack",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "target": "node",
+        "compiler": "tsc",
+        "outputPath": "dist/apps/http-app/src",
+        "main": "apps/http-app/src/repl.ts",
+        "tsConfig": "apps/http-app/tsconfig.app.json",
+        "assets": []
+      },
+      "configurations": {
+        "production": {
+          "optimization": true,
+          "extractLicenses": true,
+          "inspect": false,
+          "fileReplacements": [
+            {
+              "replace": "./src/environments/environment.ts",
+              "with": "./src/environments/environment.prod.ts"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tags": []
+}

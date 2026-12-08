@@ -1,0 +1,4226 @@
+[
+  {
+    "tagName": "ECF",
+    "parentTagNames": "",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Encabezado",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Version",
+    "parentTagNames": "Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IdDoc",
+    "parentTagNames": "Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoeCF",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "eNCF",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaVencimientoSecuencia",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorNotaCredito",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorEnvioDiferido",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorMontoGravado",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorServicioTodoIncluido",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoIngresos",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoPago",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaLimitePago",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TerminoPago",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaFormasPago",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FormaDePago",
+    "parentTagNames": "TablaFormasPago,IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FormaPago",
+    "parentTagNames": "FormaDePago,TablaFormasPago,IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoPago",
+    "parentTagNames": "FormaDePago,TablaFormasPago,IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoCuentaPago",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroCuentaPago",
+    "parentTagNames": "TipoCuentaPago,IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "BancoPago",
+    "parentTagNames": "TipoCuentaPago,IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaDesde",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaHasta",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalPaginas",
+    "parentTagNames": "IdDoc,Encabezado,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Emisor",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RNCEmisor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RazonSocialEmisor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NombreComercial",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Sucursal",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DireccionEmisor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Municipio",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Provincia",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaTelefonoEmisor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TelefonoEmisor",
+    "parentTagNames": "TablaTelefonoEmisor,Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CorreoEmisor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "WebSite",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ActividadEconomica",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CodigoVendedor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroFacturaInterna",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroPedidoInterno",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ZonaVenta",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RutaVenta",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "InformacionAdicionalEmisor",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaEmision",
+    "parentTagNames": "Emisor,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Comprador",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RNCComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IdentificadorExtranjero",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RazonSocialComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ContactoComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CorreoComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DireccionComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MunicipioComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ProvinciaComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PaisComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaEntrega",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ContactoEntrega",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DireccionEntrega",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TelefonoAdicional",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaOrdenCompra",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroOrdenCompra",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CodigoInternoComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ResponsablePago",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "InformacionAdicionalComprador",
+    "parentTagNames": "Comprador,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "InformacionesAdicionales",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaEmbarque",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroEmbarque",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroContenedor",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroReferencia",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NombrePuertoEmbarque",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CondicionesEntrega",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalFob",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Seguro",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Flete",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "OtrosGastos",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalCif",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RegimenAduanero",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NombrePuertoSalida",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NombrePuertoDesembarque",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PesoBruto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PesoNeto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "UnidadPesoBruto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "UnidadPesoNeto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CantidadBulto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "UnidadBulto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "VolumenBulto",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "UnidadVolumen",
+    "parentTagNames": "InformacionesAdicionales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Transporte",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ViaTransporte",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PaisOrigen",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DireccionDestino",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PaisDestino",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RNCIdentificacionCompaniaTransportista",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NombreCompaniaTransportista",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroViaje",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Conductor",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DocumentoTransporte",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Ficha",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Placa",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RutaTransporte",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ZonaTransporte",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroAlbaran",
+    "parentTagNames": "Transporte,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Totales",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravadoTotal",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravadoI1",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravadoI2",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravadoI3",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoExento",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ITBIS1",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ITBIS2",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ITBIS3",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS1",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS2",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS3",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoImpuestoAdicional",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ImpuestosAdicionales",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ImpuestoAdicional",
+    "parentTagNames": "ImpuestosAdicionales,Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoImpuesto",
+    "parentTagNames": "ImpuestoAdicional,ImpuestosAdicionales,Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TasaImpuestoAdicional",
+    "parentTagNames": "ImpuestoAdicional,ImpuestosAdicionales,Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoImpuestoSelectivoConsumoEspecifico",
+    "parentTagNames": "ImpuestoAdicional,ImpuestosAdicionales,Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoImpuestoSelectivoConsumoAdvalorem",
+    "parentTagNames": "ImpuestoAdicional,ImpuestosAdicionales,Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "OtrosImpuestosAdicionales",
+    "parentTagNames": "ImpuestoAdicional,ImpuestosAdicionales,Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoTotal",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoNoFacturable",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoPeriodo",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SaldoAnterior",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoAvancePago",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ValorPagar",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBISRetenido",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalISRRetencion",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBISPercepcion",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalISRPercepcion",
+    "parentTagNames": "Totales,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "OtraMoneda",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoCambio",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravadoTotalOtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravado1OtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravado2OtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoGravado3OtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoExentoOtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBISOtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS1OtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS2OtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TotalITBIS3OtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoImpuestoAdicionalOtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ImpuestosAdicionalesOtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ImpuestoAdicionalOtraMoneda",
+    "parentTagNames": "ImpuestosAdicionalesOtraMoneda,OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoImpuestoOtraMoneda",
+    "parentTagNames": "ImpuestoAdicionalOtraMoneda,ImpuestosAdicionalesOtraMoneda,OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TasaImpuestoAdicionalOtraMoneda",
+    "parentTagNames": "ImpuestoAdicionalOtraMoneda,ImpuestosAdicionalesOtraMoneda,OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoImpuestoSelectivoConsumoEspecificoOtraMoneda",
+    "parentTagNames": "ImpuestoAdicionalOtraMoneda,ImpuestosAdicionalesOtraMoneda,OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoImpuestoSelectivoConsumoAdvaloremOtraMoneda",
+    "parentTagNames": "ImpuestoAdicionalOtraMoneda,ImpuestosAdicionalesOtraMoneda,OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "OtrosImpuestosAdicionalesOtraMoneda",
+    "parentTagNames": "ImpuestoAdicionalOtraMoneda,ImpuestosAdicionalesOtraMoneda,OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoTotalOtraMoneda",
+    "parentTagNames": "OtraMoneda,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DetallesItems",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Item",
+    "parentTagNames": "DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroLinea",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaCodigosItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CodigosItem",
+    "parentTagNames": "TablaCodigosItem,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoCodigo",
+    "parentTagNames": "CodigosItem,TablaCodigosItem,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CodigoItem",
+    "parentTagNames": "CodigosItem,TablaCodigosItem,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorFacturacion",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Retencion",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorAgenteRetencionoPercepcion",
+    "parentTagNames": "Retencion,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoITBISRetenido",
+    "parentTagNames": "Retencion,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoISRRetenido",
+    "parentTagNames": "Retencion,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NombreItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorBienoServicio",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescripcionItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CantidadItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "UnidadMedida",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CantidadReferencia",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "UnidadReferencia",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaSubcantidad",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubcantidadItem",
+    "parentTagNames": "TablaSubcantidad,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Subcantidad",
+    "parentTagNames": "SubcantidadItem,TablaSubcantidad,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CodigoSubcantidad",
+    "parentTagNames": "SubcantidadItem,TablaSubcantidad,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "GradosAlcohol",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PrecioUnitarioReferencia",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaElaboracion",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaVencimientoItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Mineria",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PesoNetoKilogramo",
+    "parentTagNames": "Mineria,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PesoNetoMineria",
+    "parentTagNames": "Mineria,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoAfiliacion",
+    "parentTagNames": "Mineria,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Liquidacion",
+    "parentTagNames": "Mineria,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PrecioUnitarioItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescuentoMonto",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaSubDescuento",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubDescuento",
+    "parentTagNames": "TablaSubDescuento,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoSubDescuento",
+    "parentTagNames": "SubDescuento,TablaSubDescuento,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubDescuentoPorcentaje",
+    "parentTagNames": "SubDescuento,TablaSubDescuento,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoSubDescuento",
+    "parentTagNames": "SubDescuento,TablaSubDescuento,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RecargoMonto",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaSubRecargo",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubRecargo",
+    "parentTagNames": "TablaSubRecargo,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoSubRecargo",
+    "parentTagNames": "SubRecargo,TablaSubRecargo,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubRecargoPorcentaje",
+    "parentTagNames": "SubRecargo,TablaSubRecargo,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoSubRecargo",
+    "parentTagNames": "SubRecargo,TablaSubRecargo,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TablaImpuestoAdicional",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ImpuestoAdicional",
+    "parentTagNames": "TablaImpuestoAdicional,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoImpuesto",
+    "parentTagNames": "ImpuestoAdicional,TablaImpuestoAdicional,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "OtraMonedaDetalle",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PrecioOtraMoneda",
+    "parentTagNames": "OtraMonedaDetalle,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescuentoOtraMoneda",
+    "parentTagNames": "OtraMonedaDetalle,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RecargoOtraMoneda",
+    "parentTagNames": "OtraMonedaDetalle,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoItemOtraMoneda",
+    "parentTagNames": "OtraMonedaDetalle,Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoItem",
+    "parentTagNames": "Item,DetallesItems,ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Subtotales",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Subtotal",
+    "parentTagNames": "Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroSubTotal",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescripcionSubtotal",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Orden",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotalMontoGravadoTotal",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotalMontoGravadoI1",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotalMontoGravadoI2",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotalMontoGravadoI3",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotaITBIS",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotaITBIS1",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotaITBIS2",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotaITBIS3",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotalImpuestoAdicional",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubTotalExento",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoSubTotal",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Lineas",
+    "parentTagNames": "Subtotal,Subtotales,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescuentosORecargos",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescuentoORecargo",
+    "parentTagNames": "DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NumeroLinea",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoAjuste",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorNorma1007",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "DescripcionDescuentooRecargo",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "TipoValor",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "ValorDescuentooRecargo",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoDescuentooRecargo",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoDescuentooRecargoOtraMoneda",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 3,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "IndicadorFacturacionDescuentooRecargo",
+    "parentTagNames": "DescuentoORecargo,DescuentosORecargos,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Paginacion",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Pagina",
+    "parentTagNames": "Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "PaginaNo",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NoLineaDesde",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NoLineaHasta",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalMontoGravadoPagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalMontoGravado1Pagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalMontoGravado2Pagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalMontoGravado3Pagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalExentoPagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalItbisPagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalItbis1Pagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalItbis2Pagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalItbis3Pagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalImpuestoAdicionalPagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalImpuestoAdicional",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalImpuestoSelectivoConsumoEspecificoPagina",
+    "parentTagNames": "SubtotalImpuestoAdicional,Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalOtrosImpuesto",
+    "parentTagNames": "SubtotalImpuestoAdicional,Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "MontoSubtotalPagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "SubtotalMontoNoFacturablePagina",
+    "parentTagNames": "Pagina,Paginacion,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "InformacionReferencia",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "NCFModificado",
+    "parentTagNames": "InformacionReferencia,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RNCOtroContribuyente",
+    "parentTagNames": "InformacionReferencia,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaNCFModificado",
+    "parentTagNames": "InformacionReferencia,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "CodigoModificacion",
+    "parentTagNames": "InformacionReferencia,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "RazonModificacion",
+    "parentTagNames": "InformacionReferencia,ECF",
+    "mandatory": {
+      "31": 2,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "FechaHoraFirma",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  },
+  {
+    "tagName": "Signature",
+    "parentTagNames": "ECF",
+    "mandatory": {
+      "31": 1,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "41": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0
+    }
+  }
+]

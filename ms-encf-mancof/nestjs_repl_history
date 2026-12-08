@@ -1,0 +1,30 @@
+$(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+await $(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+$(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+$(CfService).testGetNcf({payload:{identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'}})
+$(CfService).testGetNcf({data:{identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'}})
+$(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+await $(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+$(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+await $(CfService).testGetNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+methods(CfService)
+$(CfService).test
+.exit
+quit()
+exit()
+debug()
+console.clear()
+console.clea()
+help()
+debug()
+clear
+)
+debug(
+}
+debug(
+ad\
+\\
+/
+debug()
+await $(CFController).getNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'2021-11-01'})
+$(CFController).getNcf({identificacion:'02601001064',fechaFinal:'2024-06-04', fechaInicial:'01-11-2021'})

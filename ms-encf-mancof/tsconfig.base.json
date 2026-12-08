@@ -1,0 +1,25 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "sourceMap": true,
+    "declaration": true,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "importHelpers": true,
+    "target": "ES2017",
+    "module": "CommonJS",
+    "lib": ["es2017"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@ms-encf-mancof/business": ["libs/business/src/index.ts"],
+      "@ms-encf-mancof/gateway": ["libs/gateway/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp", "migrations"]
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "typeRoots": [
+      "node_modules/@types",
+      "node_modules/typeorm-faker/@types",
+      "./typings"
+    ],
+    "types": ["mocha", "chai", "node", "typeorm-faker", "sample"]
+  },
+  "files": [],
+  "include": []
+}
